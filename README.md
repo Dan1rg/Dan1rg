@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 <h3>Frameworks</h3>
 <div>
-<img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" style="margin-right: 5px;">
+  <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" style="margin-right: 5px;">
 </div>
 
 <h3>Tools</h3>
